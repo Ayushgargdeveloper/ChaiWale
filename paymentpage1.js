@@ -23,7 +23,10 @@ function ready() {
         button.addEventListener('click', addToCartClicked)
     }
 
-    document.getElementsByClassName('btn-purchase')[0].addEventListener('click', purchaseClicked)
+    var purchaseButton = document.getElementsByClassName('btn-purchase')[0]
+    if (purchaseButton) {
+        purchaseButton.addEventListener('click', purchaseClicked)
+    }
 }
 
 function purchaseClicked() {
